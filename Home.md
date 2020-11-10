@@ -1,4 +1,4 @@
-# About EasyOFAC
+## About EasyOFAC
 EasyOFAC is the simplest way to manage OFAC KYC compliance. Real-time APIs provide instant access to screening during onboarding, before transactions, or anywhere you need within your compliance workflow. You can manage all of your customers and vendors in one place, and handle OFAC matches as they arise.
 
 EasyOFAC continuously monitors your customer base to help you establish ongoing OFAC compliance and even produces monthly compliance reports. Compliance lists are refreshed daily, so your entire customer and vendor list is re-screened on a daily to minimize your compliance risk.
